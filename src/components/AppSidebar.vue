@@ -8,6 +8,7 @@ import {
   Home,
   Images,
   Info,
+  Languages,
   Palette,
   QrCode,
   RefreshCw,
@@ -41,6 +42,7 @@ const groups = [
       { to: "/qrcode", label: "二维码", icon: QrCode },
       { to: "/color", label: "颜色工具", icon: Palette },
       { to: "/icon", label: "图标提取", icon: AppWindow },
+      { to: "/pinyin", label: "中文转拼音", icon: Languages },
     ],
   },
   {

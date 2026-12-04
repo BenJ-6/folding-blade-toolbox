@@ -7,6 +7,7 @@ import HomeView from "@/views/HomeView.vue";
 import IconExtractView from "@/views/IconExtractView.vue";
 import MetadataView from "@/views/MetadataView.vue";
 import PdfView from "@/views/PdfView.vue";
+import PinyinView from "@/views/PinyinView.vue";
 import QrCodeView from "@/views/QrCodeView.vue";
 import ResizeView from "@/views/ResizeView.vue";
 import StitchView from "@/views/StitchView.vue";
@@ -24,6 +25,7 @@ export const router = createRouter({
     { path: "/stitch", name: "stitch", component: StitchView },
     { path: "/metadata", name: "metadata", component: MetadataView },
     { path: "/qrcode", name: "qrcode", component: QrCodeView },
+    { path: "/pinyin", name: "pinyin", component: PinyinView },
     { path: "/icon", name: "icon", component: IconExtractView },
     { path: "/color", name: "color", component: ColorView },
     { path: "/devtools", name: "devtools", component: DevToolsView },

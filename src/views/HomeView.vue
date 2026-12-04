@@ -6,6 +6,7 @@ import {
   FileDown,
   FileText,
   Images,
+  Languages,
   Palette,
   QrCode,
   RefreshCw,
@@ -75,6 +76,12 @@ const tools = [
     name: "图标提取",
     description: "从 EXE、DLL、ICO 文件中提取内嵌图标，导出 PNG 或 ICO。",
     icon: AppWindow,
+  },
+  {
+    to: "/pinyin",
+    name: "中文转拼音",
+    description: "把中文实时转换成带声调、无声调拼音或首字母缩写，并逐字对照。",
+    icon: Languages,
   },
   {
     to: "/devtools",
